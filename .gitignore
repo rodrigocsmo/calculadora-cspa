@@ -1,0 +1,6 @@
+fonte/
+testes/
+*rancar*
+*.env
+.env*
+.DS_Store

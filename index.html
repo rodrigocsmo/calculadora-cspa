@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Calculadora CSPA</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..800;1,400..800&display=swap">
+<link rel="stylesheet" href="entrar.css" id="css-entrar">
+</head>
+<body>
+<header><h1>Calculadora CSPA</h1></header>
+<main>
+<h2>Entrar</h2>
+<p>Acesso só para pessoas autorizadas.</p>
+<p id="aviso" role="alert" hidden></p>
+<form id="f" novalidate>
+<div><label for="login">Login</label><input id="login" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="100"></div>
+<div><label for="senha">Senha</label><input id="senha" type="password" autocomplete="current-password" maxlength="200"></div>
+<button id="vai">Entrar</button>
+</form>
+<noscript><p>Esta página precisa de JavaScript para funcionar.</p></noscript>
+</main>
+<script src="entrar.js"></script>
+</body>
+</html>
